@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Evaluation & Prompt Engineering Portfolio</title>
+    <style>
+        :root {
+            --primary-color: #0f172a;
+            --accent-color: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --border-color: #e2e8f0;
+            --text-main: #334155;
+            --text-muted: #64748b;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 40px 20px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+        }
+        header {
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 20px;
+            margin-bottom: 35px;
+        }
+        h1 {
+            color: var(--primary-color);
+            font-size: 28px;
+            margin: 0 0 10px 0;
+        }
+        .subtitle {
+            color: var(--text-muted);
+            font-size: 16px;
+            margin: 0;
+        }
+        h2 {
+            color: var(--primary-color);
+            font-size: 20px;
+            margin-top: 40px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        h2::before {
+            content: "";
+            display: inline-block;
+            width: 6px;
+            height: 20px;
+            background-color: var(--accent-color);
+            border-radius: 3px;
+        }
+        .excel-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 25px;
+            font-size: 14px;
+            background: #fff;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .excel-table th, .excel-table td {
+            border-bottom: 1px solid var(--border-color);
+            border-right: 1px solid var(--border-color);
+            padding: 14px 16px;
+            text-align: left;
+            vertical-align: top;
+        }
+        .excel-table th:last-child, .excel-table td:last-child {
+            border-right: none;
+        }
+        .excel-table th {
+            background-color: #f1f5f9;
+            color: var(--primary-color);
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 12px;
+            letter-spacing: 0.5px;
+        }
+        .excel-table tr:last-child td {
+            border-bottom: none;
+        }
+        .excel-table tr:hover {
+            background-color: #f8fafc;
+        }
+        code {
+            background: #f1f5f9;
+            color: #0f172a;
+            padding: 3px 6px;
+            border-radius: 4px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 13px;
+            border: 1px solid var(--border-color);
+        }
+        .badge {
+            display: inline-block;
+            background: #eff6ff;
+            color: var(--accent-color);
+            padding: 3px 8px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-weight: 600;
+            border: 1px solid #bfdbfe;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Developer & AI Evaluation Portfolio</h1>
+            <p class="subtitle">A structured data dashboard showcasing competencies in prompt engineering, search quality evaluation, AI content review, and function calling workflows.</p>
+        </header>
+
+        <!-- PROJECT 1: PROMPT ENGINEERING -->
+        <h2>Project 1: Prompt Engineering Portfolio</h2>
+        <table class="excel-table">
+            <thead>
+                <tr>
+                    <th style="width: 25%;">Category / Goal</th>
+                    <th style="width: 45%;">Prompt Design</th>
+                    <th style="width: 30%;">Why It Works</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Education</strong><br><span style="color:var(--text-muted); font-size:13px;">Simplify complex topics</span></td>
+                    <td><code>Explain photosynthesis to a 12 year old student using simple language, a real life analogy, and a short summary.</code></td>
+                    <td>Defines target audience, complexity level, and explicit output structure.</td>
+                </tr>
+                <tr>
+                    <td><strong>Productivity</strong><br><span style="color:var(--text-muted); font-size:13px;">Build a realistic study plan</span></td>
+                    <td><code>I am a university student with classes from 8 AM to 4 PM. Create a weekly study timetable that includes revision, rest, exercise, and social time.</code></td>
+                    <td>Provides strict user context, schedule constraints, and holistic lifestyle outcomes.</td>
+                </tr>
+                <tr>
+                    <td><strong>Brainstorming</strong><br><span style="color:var(--text-muted); font-size:13px;">Generate niche content ideas</span></td>
+                    <td><code>I run a social media page focused on AI and technology. Generate 30 content ideas that are educational, beginner friendly, and likely to increase engagement.</code></td>
+                    <td>Outlines the exact niche, audience demographic, and engagement goals.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- PROJECT 2: SEARCH QUALITY EVALUATION -->
+        <h2>Project 2: Search Quality Evaluation</h2>
+        <table class="excel-table">
+            <thead>
+                <tr>
+                    <th style="width: 15%;">Query Type</th>
+                    <th style="width: 30%;">User Question</th>
+                    <th style="width: 30%;">Better Result</th>
+                    <th style="width: 25%;">Evaluation Rationale</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Productivity</strong></td>
+                    <td>How can I improve my time management?</td>
+                    <td><span class="badge">Result A</span> Use a planner, prioritize tasks, break down steps...</td>
+                    <td>Directly answers query with comprehensive, clear, and actionable steps rather than vague statements.</td>
+                </tr>
+                <tr>
+                    <td><strong>Travel</strong></td>
+                    <td>What should I pack for a weekend trip?</td>
+                    <td><span class="badge">Result A</span> Clothes for 2 days, toiletries, phone charger...</td>
+                    <td>Provides a practical, organized, and specific checklist fulfilling complete user intent.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- PROJECT 6: AI CONTENT REVIEW -->
+        <h2>Project 6: AI Content Review</h2>
+        <table class="excel-table">
+            <thead>
+                <tr>
+                    <th style="width: 20%;">Domain</th>
+                    <th style="width: 30%;">AI-Generated Paragraph</th>
+                    <th style="width: 25%;">Review Findings</th>
+                    <th style="width: 25%;">Improved Rewrite</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>AI Technology</strong></td>
+                    <td>"Artificial intelligence is a robot that thinks exactly like humans. It can solve every problem without making mistakes."</td>
+                    <td>Factual errors (AI is not a robot, makes mistakes), overly absolute and misleading tone.</td>
+                    <td>Artificial intelligence (AI) is a technology enabling pattern recognition and predictions, though it is not perfect and can make errors.</td>
+                </tr>
+                <tr>
+                    <td><strong>Healthcare</strong></td>
+                    <td>"Everyone should drink exactly eight glasses of water every day because it is the perfect amount for everyone."</td>
+                    <td>Too definitive and broad; water needs vary based on age, climate, health, and activity.</td>
+                    <td>Staying hydrated is important, but individual water needs vary depending on factors like age, activity level, climate, and health.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- PROJECT 3: FUNCTION CALLING -->
+        <h2>Project 3: Function Calling & AI Agent Scenarios</h2>
+        <table class="excel-table">
+            <thead>
+                <tr>
+                    <th style="width: 20%;">Scenario</th>
+                    <th style="width: 30%;">User Request & Reasoning</th>
+                    <th style="width: 25%;">Tool / Parameters</th>
+                    <th style="width: 25%;">Simulated Output & Response</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Calendar Scheduling</strong></td>
+                    <td>Request: <em>"Schedule a meeting with Sarah tomorrow at 2:00 PM."</em><br><span style="color:var(--text-muted); font-size:12px;">Reasoning: Requires calendar service access.</span></td>
+                    <td><code>create_calendar_event</code><br>• Title: Meeting with Sarah<br>• Time: Tomorrow, 2:00 PM</td>
+                    <td><strong>Output:</strong> Meeting added.<br><strong>Response:</strong> Done! Your meeting with Sarah has been scheduled.</td>
+                </tr>
+                <tr>
+                    <td><strong>Email Assistant</strong></td>
+                    <td>Request: <em>"Email my lecturer and tell her I'll submit my assignment tomorrow."</em><br><span style="color:var(--text-muted); font-size:12px;">Reasoning: Requires external mail dispatch.</span></td>
+                    <td><code>send_email</code><br>• Recipient: Lecturer<br>• Subject: Assignment Submission</td>
+                    <td><strong>Output:</strong> Email sent.<br><strong>Response:</strong> Your email has been sent successfully to your lecturer.</td>
+                </tr>
+                <tr>
+                    <td><strong>Calculator</strong></td>
+                    <td>Request: <em>"What's 125 × 48?"</em><br><span style="color:var(--text-muted); font-size:12px;">Reasoning: Requires precise math calculation.</span></td>
+                    <td><code>calculator</code><br>• Expression: 125 × 48</td>
+                    <td><strong>Output:</strong> 6000<br><strong>Response:</strong> 125 × 48 = 6,000.</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+
+</body>
+</html>
